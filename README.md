@@ -174,3 +174,9 @@ Running the notebooks in sequence will open the MLflow UI in Jupyter through a h
 
 3. PyTorch / TorchVision. *`torchvision.datasets.Food101` documentation*.  
    Docs: [official TorchVision Food101 docs](https://docs.pytorch.org/vision/main/generated/torchvision.datasets.Food101.html)
+
+## License
+
+The author's original contributions are licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+
+The license applies only to the author's original contributions. Third-party datasets (including Food-101), dataset images, pretrained model weights, and any third-party material in derived model artifacts or figures remain subject to their respective licenses and terms. Previously released versions retain their applicable licenses.
